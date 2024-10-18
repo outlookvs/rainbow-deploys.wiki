@@ -1,4 +1,5 @@
 Welcome to the rainbow-deploys wiki!
+
 https://learnk8s.io/graceful-shutdown
 
 https://release.com/blog/rainbow-deployment-why-and-how-to-do-it
